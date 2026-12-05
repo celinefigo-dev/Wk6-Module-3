@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- External JavaScript Library -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Student Task Manager</h1>
+            <p>Organize your assignments and study tasks</p>
+        </header>
+
+        <!-- Task Statistics -->
+        <div class="statistics">
+            <div class="stat">
+                <h2 id="totalTasks">0</h2>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="stat">
+                <h2 id="completedTasks">0</h2>
+                <p>Completed</p>
+            </div>
+
+            <div class="stat">
+                <h2 id="pendingTasks">0</h2>
+                <p>Pending</p>
+            </div>
+        </div>
+
+        <!-- Add New Task -->
+        <form id="taskForm">
+            <input type="text" id="taskInput" placeholder="Enter a new task">
+
+            <input type="date" id="dueDate">
+
+            <select id="priority">
+                <option value="Low">Low Priority</option>
+                <option value="Medium">Medium Priority</option>
+                <option value="High">High Priority</option>
+            </select>
+
+            <button type="submit">Add Task</button>
+        </form>
+
+        <!-- Filter Tasks -->
+        <div class="filters">
+            <button onclick="filterTasks('all')">All</button>
+            <button onclick="filterTasks('pending')">Pending</button>
+            <button onclick="filterTasks('completed')">Completed</button>
+        </div>
+
+        <!-- Display Tasks -->
+        <ul id="taskList"></ul>
+
+        <!-- Progress Bar -->
+        <div class="progress-container">
+            <h3>Task Completion Progress</h3>
+            <progress id="progressBar" value="0" max="100"></progress>
+            <p id="progressText">0% Completed</p>
+        </div>
+
+        <footer>
+            <p>CSE 310 | JavaScript Module 3</p>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
