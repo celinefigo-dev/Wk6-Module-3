@@ -18,7 +18,7 @@ My purpose for writing this software was to learn more about
 JavaScript functions, arrays, recursion, exception handling,
 external libraries, and DOM manipulation.
 
-[Software Demo Video](INSERT_VIDEO_LINK_HERE)
+[Software Demo Video](https://youtu.be/qGZQHpYMRbk)
 
 # Development Environment
 

@@ -212,14 +212,14 @@ function filterTasks(filter) {
     displayTasks();
 }
 
-// Recursive function to count completed tasks
+// Recursion function to count completed tasks
 function countCompletedTasks(taskArray, index = 0) {
     // Base case
     if (index >= taskArray.length) {
         return 0;
     }
 
-    // Recursive case
+    // Recursion case
     return (taskArray[index].completed ? 1 : 0)
         + countCompletedTasks(taskArray, index + 1);
 }
